@@ -1,0 +1,6 @@
+/**:
+  ros__parameters:
+    heuristic_weight: 1.5
+    search_timeout: 2.0
+    inflation_radius: 3
+    allow_diagonal: true
